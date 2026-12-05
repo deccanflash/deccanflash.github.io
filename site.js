@@ -4,7 +4,7 @@ const KPIS=[
  {k:"24K gold / 10g",v:"₹1,29,940",n:"4 Dec 2026 · India rate, 22K ₹1,19,110",c:"Below record"},
  {k:"UPI · Nov 2026",v:"2,472 cr",n:"payments worth ₹31.13 lakh cr",c:"+21% YoY"},
  {k:"GST · Nov 2026",v:"₹2.17L cr",n:"gross collection, ₹2,16,548 cr",c:"+27.2% YoY"},
- {k:"Forex reserves",v:"$700.9B",n:"week ended 20 Nov · down $4.4B",c:"World top 5"},
+ {k:"Forex reserves",v:"$699.4B",n:"week ended 27 Nov · down $1.5B",c:"World top 5"},
  {k:"Retail inflation",v:"6.09%",n:"CPI, October 2026 · above RBI's 6% limit",c:"24-month high",red:true}
 ];
 const RANKS=[
@@ -23,7 +23,7 @@ const RANKS=[
  {pos:3,t:"Vehicle sales",u:"2025, million vehicles",src:"OICA",url:"https://oica.net/",fmt:v=>v.toFixed(2)+"M",
   r:[["China",34.40],["USA",16.68],["India",5.52],["Japan",4.57],["Germany",3.21]]},
  {pos:5,t:"Foreign exchange reserves",u:"US$ bn, latest (Switzerland approx.)",src:"RBI; central banks via Trading Economics",url:"https://tradingeconomics.com/country-list/foreign-exchange-reserves",fmt:v=>"$"+Math.round(v).toLocaleString("en-US")+"B",
-  r:[["China",3438],["Japan",1208],["Switzerland",950],["Russia",769],["India",700.9]]},
+  r:[["China",3438],["Japan",1208],["Switzerland",950],["Russia",769],["India",699.4]]},
  {pos:1,t:"Feature films made in a year",u:"Guinness World Records (2013 count, latest verified)",src:"Guinness World Records",url:"https://www.guinnessworldrecords.com/world-records/largest-annual-film-output",fmt:v=>Math.round(v).toLocaleString("en-IN"),
   r:[["India",1724],["Nigeria (approx.)",1000],["USA",738]]},
 ];
