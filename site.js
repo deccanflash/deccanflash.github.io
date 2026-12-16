@@ -1,7 +1,7 @@
 
 const KPIS=[
  {k:"RBI repo rate",v:"6.00%",n:"Hiked 50 bps on 4 Dec 2026",c:"Rate hike",red:true},
- {k:"24K gold / 10g",v:"₹1,27,910",n:"16 Dec 2026 · India rate, 22K ₹1,17,250",c:"Down ₹540 on 16 Dec"},
+ {k:"24K gold / 10g",v:"₹1,27,910",n:"16 Dec 2026 · India rate, 22K ₹1,17,250",c:"Down ₹540"},
  {k:"UPI · Nov 2026",v:"2,472 cr",n:"payments worth ₹31.13 lakh cr",c:"+21% YoY"},
  {k:"GST · Nov 2026",v:"₹2.17L cr",n:"gross collection, ₹2,16,548 cr",c:"+27.2% YoY"},
  {k:"Forex reserves",v:"$698.6B",n:"week ended 4 Dec · down $0.8B",c:"World top 5"},
